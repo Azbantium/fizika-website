@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en-SG">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Workshops | FIZIKA</title>
+    <meta name="description" content="Hands-on STEM workshops run by Project FIZIKA volunteers at secondary schools in Singapore: light and electromagnetism, heat transfer and a STEM escape room.">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/site.css">
+    <script>document.documentElement.classList.add('js')</script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="masthead">
+        <a class="masthead__logo" href="index.html"><img src="assets/img/fizika-banner.webp" width="995" height="267" alt="FIZIKA home"></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><i></i><i></i></button>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html"><span>Home</span></a></li>
+                <li class="has-submenu">
+                    <button class="submenu-button" type="button" aria-expanded="false" aria-controls="programs-menu"><span>Programs</span></button>
+                    <span class="submenu-label">Programs</span>
+                    <ul class="submenu" id="programs-menu">
+                        <li><a href="program-classes.html"><span>Classes</span></a></li>
+                        <li><a href="program-workshops.html" aria-current="page"><span>Workshops</span></a></li>
+                        <li><a href="program-outreach.html"><span>Outreach</span></a></li>
+                    </ul>
+                </li>
+                <li><a href="resources.html"><span>Resources</span></a></li>
+                <li><a href="team.html"><span>Our Team</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="opening opening--motor">
+            <div>
+                <h1>Workshops</h1>
+                <p class="lead">Hands-on STEM workshops for secondary schools, planned and run by volunteers.</p>
+            </div>
+
+            <!-- The first thing students build with us. motor.js spins it and swaps the wire. -->
+            <div class="motor" id="motor">
+                <svg viewBox="60 0 280 412" role="img" aria-label="A battery standing on a magnet, with a bent copper wire balanced on top and spinning around it.">
+                    <ellipse cx="200" cy="378" rx="132" ry="26" fill="#f6dfb8" />
+                    <g class="motor__back"><path /><path /></g>
+                    <image href="assets/img/battery.webp" x="140" y="112" width="120" height="290" />
+                    <g class="motor__front"><path d="M247 362H292V84H216L200 126 184 84H108V362H153" /><path d="M247 362H292V84H216L200 126 184 84H108V362H153" /></g>
+                </svg>
+                <div class="motor__side">
+                    <p>Students learn about magnetic forces by building their own homopolar motor!</p>
+                    <div class="motor__shapes" role="group" aria-label="Wire shape" hidden>
+                        <button type="button" data-wire="square" aria-pressed="true" aria-label="Square"><svg viewBox="0 0 48 48"><path d="M20 41H8V9h12l4 9 4-9h12v32H28" /></svg></button>
+                        <button type="button" data-wire="heart" aria-pressed="false" aria-label="Heart"><svg viewBox="0 0 48 48"><path d="M19 42h10M20 37C10 28 5 21 7 14c2-8 14-8 17 3 3-11 15-11 17-3 2 7-3 14-13 23" /></svg></button>
+                        <button type="button" data-wire="dancer" aria-pressed="false" aria-label="Dancer"><svg viewBox="0 0 48 48"><path d="M22 14c-5-3-4-10 2-10s7 7 2 10h13v4H26l-2 9-5-3c-5 4 2 7 6 7s8 2 3 5-13 1-10 4 9 2 11 3M22 14H9v4h13" /></svg></button>
+                        <button type="button" data-wire="spring" aria-pressed="false" aria-label="Spring"><svg viewBox="0 0 48 48"><path d="M15 14c0-9 6-10 9 1 3-11 9-10 9-1v3c0 6-18 5-18 9s18 1 18 5-18 2-18 6 18 1 18 6" /></svg></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="invite" id="for-schools">
+            <div>
+                <h2>Bring a workshop to your school</h2>
+                <p>Are you a teacher? Tell us which workshop you would like and roughly how many students would join.</p>
+            </div>
+            <div class="invite__contact">
+                <a class="button" href="mailto:pho.fizika@gmail.com?subject=FIZIKA%20workshop%20at%20our%20school">Email us</a>
+                <p>pho.fizika@gmail.com</p>
+            </div>
+        </section>
+
+        <section class="workshop workshop--light" id="light">
+            <div class="workshop__about">
+                <h2 class="ruled">Light and electromagnetism</h2>
+                <p><b>Peirce Secondary School</b>, 17 July 2026<br><b>Paya Lebar Methodist Girls’ School</b>, 29 July 2026</p>
+                <p class="workshop__rating">Rated 8.3 out of 10</p>
+                <p>by 43 students across the two schools</p>
+                <ul class="stations">
+                    <li><h3>Homopolar motor</h3><p>Bend a copper wire, balance it on a battery and see which shapes spin.</p></li>
+                    <li><h3>Pepper’s Ghost</h3><p>Fold a plastic pyramid that turns a phone video into a floating “hologram”, and take it home.</p></li>
+                    <li><h3>Laser waterfall</h3><p>Send a laser down a stream of water and find out how fibre optics carry light.</p></li>
+                </ul>
+            </div>
+            <figure class="shot shot--fill">
+                <img class="photo" src="assets/img/workshop-motor.webp" srcset="assets/img/workshop-motor-800.webp 800w, assets/img/workshop-motor.webp 1600w" sizes="(min-width: 72rem) 37rem, (min-width: 48rem) 46vw, 90vw" width="1600" height="1200" loading="lazy" alt="Students in yellow Peirce shirts stand around a lab bench bending copper wire, with batteries and pliers on the table.">
+                <figcaption>Bending wire for the homopolar motor at Peirce. The one in front is a heart.</figcaption>
+            </figure>
+            <div class="shots shots--pair">
+            <figure class="shot">
+                <img class="photo" src="assets/img/workshop-ghost.webp" srcset="assets/img/workshop-ghost-800.webp 800w, assets/img/workshop-ghost.webp 1600w" sizes="(min-width: 72rem) 42rem, (min-width: 48rem) 54vw, 90vw" width="1600" height="1200" loading="lazy" alt="Two students crouch at bench height, each lowering a clear plastic pyramid onto a phone.">
+                <figcaption>Lining up the Pepper’s Ghost pyramids on two phones.</figcaption>
+            </figure>
+            <figure class="shot">
+                <img class="photo" src="assets/img/workshop-station.webp" srcset="assets/img/workshop-station-800.webp 800w, assets/img/workshop-station.webp 982w" sizes="(min-width: 72rem) 27rem, (min-width: 48rem) 34vw, 90vw" width="982" height="1246" loading="lazy" alt="A volunteer leans over a worksheet on a lab bench while students in school pinafores follow along.">
+                <figcaption>A volunteer goes through a worksheet with students at Paya Lebar Methodist Girls’ School.</figcaption>
+            </figure>
+            </div>
+        </section>
+
+        <section class="workshop workshop--heat" id="heat">
+            <div class="workshop__about">
+                <h2 class="ruled">Heat transfer</h2>
+                <p><b>Peirce Secondary School</b>, 24 July 2026</p>
+                <p class="workshop__rating">Rated 9.0 out of 10</p>
+                <p>by 17 students</p>
+            </div>
+                <ul class="stations">
+                    <li><h3>Heat shield competition</h3><p>Each team has 20 tokens to spend on materials. They build a cooler, leave ice inside, then weigh what is left.</p></li>
+                    <li><h3>Balloon mystery</h3><p>We hold two balloons over a candle, one with air and one with water. Why does the one with water last longer?</p></li>
+                </ul>
+            <div class="shots shots--three">
+            <figure class="shot">
+                <img class="photo" src="assets/img/workshop-cooler.webp" srcset="assets/img/workshop-cooler-800.webp 800w, assets/img/workshop-cooler.webp 1500w" sizes="(min-width: 72rem) 27rem, (min-width: 48rem) 34vw, 90vw" width="1500" height="1125" loading="lazy" alt="Three students press bubble wrap into a white foam box on a lab bench, with scissors and a ruler beside it.">
+                <figcaption>Lining a cooler with bubble wrap.</figcaption>
+            </figure>
+            <figure class="shot">
+                <img class="photo" src="assets/img/workshop-materials.webp" srcset="assets/img/workshop-materials-800.webp 800w, assets/img/workshop-materials.webp 1200w" sizes="(min-width: 72rem) 27rem, (min-width: 48rem) 34vw, 90vw" width="1200" height="1600" loading="lazy" alt="A student holds a pack of ice and a foil-covered box at a table of foil, cling wrap, cardboard, string and paper towels.">
+                <figcaption>Ice in one hand, cooler in the other.</figcaption>
+            </figure>
+            <figure class="shot">
+                <img class="photo" src="assets/img/workshop-foil.webp" srcset="assets/img/workshop-foil-800.webp 800w, assets/img/workshop-foil.webp 1600w" sizes="(min-width: 72rem) 27rem, (min-width: 48rem) 34vw, 90vw" width="1600" height="1200" loading="lazy" alt="A team at a lab bench wraps a box with aluminium foil and bubble wrap while others work behind them.">
+                <figcaption>A team wrapping its box in foil.</figcaption>
+            </figure>
+            </div>
+        </section>
+
+        <section class="workshop workshop--escape" id="escape-room">
+            <div class="workshop__about">
+                <h2 class="ruled">STEM escape room</h2>
+                <p><b>Paya Lebar Methodist Girls’ School</b>, 12 August 2026</p>
+                <p>Students are locked inside Cold Spring Haven, a fictional research lab. They have to work as a team to recover the password.</p>
+                <ul class="stations">
+                    <li><h3>Chain fountain</h3><p>Explain why a bead chain leaps out of its container.</p></li>
+                    <li><h3>DNA-CRISPR</h3><p>Find, cut and repair a mutation on paper DNA strips.</p></li>
+                    <li><h3>Magic flame</h3><p>Identify compounds from the colours of their flames.</p></li>
+                    <li><h3>Exploration route</h3><p>Solve logic puzzles to unlock more clues.</p></li>
+                    <li><h3>Final challenge</h3><p>Agree on a group strategy to crack a hat puzzle.</p></li>
+                </ul>
+            </div>
+            <figure class="shot shot--fill">
+                <img class="photo" src="assets/img/workshop-puzzle.webp" srcset="assets/img/workshop-puzzle-800.webp 800w, assets/img/workshop-puzzle.webp 1600w" sizes="(min-width: 72rem) 37rem, (min-width: 48rem) 46vw, 90vw" width="1600" height="1200" loading="lazy" alt="A student holds a puzzle sheet titled Lumpy the Lizard and Bumpy the Buzzard, with paper DNA strips and a lab map on the table.">
+                <figcaption>Lumpy the Lizard and Bumpy the Buzzard, one of the logic puzzles.</figcaption>
+            </figure>
+            <div class="shots shots--three">
+            <figure class="shot">
+                <img class="photo" src="assets/img/workshop-group.webp" srcset="assets/img/workshop-group-800.webp 800w, assets/img/workshop-group.webp 1600w" sizes="(min-width: 72rem) 27rem, (min-width: 48rem) 34vw, 90vw" width="1600" height="1200" loading="lazy" alt="Students in school pinafores crowd around a volunteer in a blue Hwa Chong shirt in a school lab.">
+                <figcaption>Students gather around a volunteer’s station.</figcaption>
+            </figure>
+            <figure class="shot">
+                <img class="photo" src="assets/img/workshop-dna.webp" srcset="assets/img/workshop-dna-800.webp 800w, assets/img/workshop-dna.webp 1600w" sizes="(min-width: 72rem) 27rem, (min-width: 48rem) 34vw, 90vw" width="1600" height="1200" loading="lazy" alt="Hands sort paper strips printed with coloured DNA letters next to a longer printed strand.">
+                <figcaption>Matching guide RNA strips to a strand of DNA.</figcaption>
+            </figure>
+            <figure class="shot">
+                <img class="photo" src="assets/img/workshop-chain.webp" srcset="assets/img/workshop-chain-800.webp 800w, assets/img/workshop-chain.webp 1600w" sizes="(min-width: 72rem) 27rem, (min-width: 48rem) 34vw, 90vw" width="1600" height="1200" loading="lazy" alt="A student sketches force diagrams beside a worksheet question about a chain leaving a jar, with a box of bead chain nearby.">
+                <figcaption>Working out the forces on the chain fountain.</figcaption>
+            </figure>
+            </div>
+        </section>
+
+        <section class="workshop workshop--sheets" id="worksheets">
+            <div class="workshop__about">
+                <h2 class="ruled">Our worksheets</h2>
+                <p>Students get instructions for each build, and questions that explain the physics behind it. We make them ourselves.</p>
+            </div>
+            <figure class="shot">
+                <img src="assets/img/worksheet-motor.webp" width="600" height="761" loading="lazy" alt="Worksheet page titled Station 2: The Homopolar Motor, with four instructions, safety tips and drawings of wire shapes to try.">
+                <figcaption>How to build the homopolar motor, with wire shapes to try.</figcaption>
+            </figure>
+            <figure class="shot">
+                <img src="assets/img/worksheet-crossword.webp" width="602" height="761" loading="lazy" alt="Worksheet page titled Explanation of Phenomenon, with a diagram of a laser beam inside a stream of water, a paragraph with eight blanks and a crossword.">
+                <figcaption>A crossword that explains the laser waterfall.</figcaption>
+            </figure>
+        </section>
+
+        <section class="workshop workshop--words" id="feedback">
+            <div class="workshop__about">
+                <h2 class="ruled">What students said</h2>
+                <p><b>52 of 60</b> students agreed that the workshop improved their understanding.</p>
+                <p><b>18 of 24</b> at Paya Lebar Methodist Girls’ School said they would sign up for another.</p>
+                <p class="workshop__note">From our surveys after the three July workshops.</p>
+            </div>
+            <div class="quotes">
+                <figure><blockquote>“It’s really fun. I hope I have more opportunities to participate”</blockquote><figcaption>Peirce student, 17 July</figcaption></figure>
+                <figure><blockquote>“the mentors were pretty engaging and clear with their demonstrations”</blockquote><figcaption>Paya Lebar Methodist Girls’ School student, 29 July</figcaption></figure>
+                <figure><blockquote>“May you continue to inspire others.”</blockquote><figcaption>Paya Lebar Methodist Girls’ School teacher, in a thank-you note to our volunteers</figcaption></figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div>
+            <a class="footer__contact" href="mailto:pho.fizika@gmail.com">Contact us
+                <svg viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M1 12h36M27 2l10 10-10 10" /></svg>
+            </a>
+            <p class="footer__email">pho.fizika@gmail.com</p>
+        </div>
+        <ul class="footer__links">
+            <li><a href="https://www.instagram.com/project_fizika/">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/company/projectfizika">LinkedIn</a></li>
+            <li><a href="https://discord.gg/wjBv9sYKH9">Discord</a></li>
+            <li><a href="https://blog.projectfizika.com">Blog</a></li>
+        </ul>
+    </footer>
+
+    <script src="assets/nav.js"></script>
+    <script src="assets/reveal.js"></script>
+    <script src="assets/motor.js"></script>
+</body>
+
+</html>

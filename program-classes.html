@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en-SG">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Classes | FIZIKA</title>
+    <meta name="description" content="Free SJPO and SPhO classes from Project FIZIKA, at schools, at Science Centre Singapore and online, with recorded lessons and handouts.">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/site.css">
+    <script>document.documentElement.classList.add('js')</script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="masthead">
+        <a class="masthead__logo" href="index.html"><img src="assets/img/fizika-banner.webp" width="995" height="267" alt="FIZIKA home"></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><i></i><i></i></button>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html"><span>Home</span></a></li>
+                <li class="has-submenu">
+                    <button class="submenu-button" type="button" aria-expanded="false" aria-controls="programs-menu"><span>Programs</span></button>
+                    <span class="submenu-label">Programs</span>
+                    <ul class="submenu" id="programs-menu">
+                        <li><a href="program-classes.html" aria-current="page"><span>Classes</span></a></li>
+                        <li><a href="program-workshops.html"><span>Workshops</span></a></li>
+                        <li><a href="program-outreach.html"><span>Outreach</span></a></li>
+                    </ul>
+                </li>
+                <li><a href="resources.html"><span>Resources</span></a></li>
+                <li><a href="team.html"><span>Our Team</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="opening opening--model">
+            <div>
+                <h1>Classes</h1>
+                <p class="lead">Free physics olympiad classes taught by volunteers.</p>
+            </div>
+
+            <!-- The teaching model as an electric circuit. It builds clockwise when the page opens: each --at is
+                 when that piece appears. site.css does all of it. -->
+            <div class="cycle" id="cycle">
+                <svg class="cycle__ring" viewBox="0 0 400 400" aria-hidden="true">
+                    <path class="cycle__wire" style="--at: 0.9s" pathLength="1" d="M305.8 54.4A180 180 0 0 1 371.2 255.6" />
+                    <path class="cycle__wire" style="--at: 1.7s" pathLength="1" d="M371.2 255.6A180 180 0 0 1 200.0 380.0" />
+                    <path class="cycle__wire" style="--at: 2.5s" pathLength="1" d="M200.0 380.0A180 180 0 0 1 28.8 255.6" />
+                    <path class="cycle__wire" style="--at: 3.3s" pathLength="1" d="M28.8 255.6A180 180 0 0 1 94.2 54.4" />
+                    <path class="cycle__wire" style="--at: 4.4s" pathLength="1" d="M94.2 54.4A180 180 0 0 1 305.8 54.4" />
+                    <path class="cycle__current" pathLength="44" d="M305.8 54.4A180 180 0 0 1 200 380A180 180 0 1 1 305.8 54.4" />
+                </svg>
+                <div class="cycle__middle">
+                    <h2>Our teaching model</h2>
+                </div>
+                <ol class="cycle__steps">
+                    <li class="cycle__step cycle__step--right" style="--x: 0.588; --y: -0.809; --at: 0.5s">
+                        <img src="assets/img/class-lesson.webp" width="420" height="290" alt="">
+                        <div><h3>In-person lessons</h3><p>Held biweekly.</p></div>
+                    </li>
+                    <li class="cycle__step cycle__step--right" style="--x: 0.951; --y: 0.309; --at: 1.5s">
+                        <img src="assets/img/class-handout.webp" width="288" height="360" alt="">
+                        <div><h3>Original handouts</h3><p>Concise notes and examples for <a href="resources.html">key topics</a>.</p></div>
+                    </li>
+                    <li class="cycle__step cycle__step--below" style="--x: 0; --y: 1; --at: 2.3s">
+                        <img src="assets/img/class-problem.webp" width="292" height="360" alt="">
+                        <div><h3>Problem sets</h3><p>On Google Forms, marked automatically.</p></div>
+                    </li>
+                    <li class="cycle__step cycle__step--left" style="--x: -0.951; --y: 0.309; --at: 3.1s">
+                        <img src="assets/img/class-lecture.webp" width="420" height="279" alt="">
+                        <div><h3>Online lectures</h3><p>Short videos on additional topics.</p></div>
+                    </li>
+                    <li class="cycle__step cycle__step--left cycle__step--return" style="--x: -.588; --y: -.809; --at: 3.9s">
+                        <span class="cycle__bulb"><svg viewBox="0 0 240 240" aria-hidden="true"><path d="M58 143L30 153M55 111L37 109M66 82L41 65M90 61L81 45M120 54L120 24M150 61L159 45M174 82L199 65M185 111L203 109M182 143L210 153" /></svg><img src="assets/img/bulb.webp" width="375" height="573" alt=""></span>
+                        <div><h3>Students who excel come back to teach.</h3></div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="invite" id="for-schools">
+            <div>
+                <h2>Bring FIZIKA to your school</h2>
+                <p>Are you a teacher? If you would like us to run this program for your students, get in touch.</p>
+            </div>
+            <div class="invite__contact">
+                <a class="button" href="mailto:pho.fizika@gmail.com?subject=FIZIKA%20classes%20at%20our%20school">Email us</a>
+                <p>pho.fizika@gmail.com</p>
+            </div>
+        </section>
+
+        <section class="venue venue--peirce" id="peirce">
+            <div class="venue__text">
+                <h2 class="ruled">Peirce Secondary School</h2>
+                <p><b>SJPO 2026</b></p>
+                <p class="venue__count">Over 25 students</p>
+                <p>We trained Peirce students for the SJPO at their own school. One of them won a Bronze award, the school’s first.</p>
+            </div>
+            <img class="photo" src="assets/img/class-peirce.webp" srcset="assets/img/class-peirce-800.webp 800w, assets/img/class-peirce.webp 1600w" sizes="(min-width: 72rem) 44rem, (min-width: 48rem) 55vw, 90vw" width="1600" height="1079" loading="lazy" alt="Students in yellow Peirce shirts watch a FIZIKA lesson on terminal velocity in a classroom.">
+            <img class="photo" src="assets/img/class-briefing.webp" srcset="assets/img/class-briefing-800.webp 800w, assets/img/class-briefing.webp 1200w" sizes="(min-width: 48rem) 22rem, 90vw" width="1200" height="1110" loading="lazy" alt="A FIZIKA volunteer beside a projected slide titled SJPO Briefing, Project FIZIKA x Peirce Secondary School.">
+        </section>
+
+        <section class="venue venue--science" id="science-centre">
+            <h2 class="ruled">Science Centre Singapore</h2>
+            <img class="photo" src="assets/img/class-science-centre.webp" srcset="assets/img/class-science-centre-800.webp 800w, assets/img/class-science-centre.webp 1600w" sizes="(min-width: 72rem) 42rem, (min-width: 48rem) 55vw, 90vw" width="1600" height="1027" loading="lazy" alt="Students around a long table follow a lesson on circular motion.">
+            <img class="photo" src="assets/img/class-science-centre-table.webp" srcset="assets/img/class-science-centre-table-800.webp 800w, assets/img/class-science-centre-table.webp 1600w" sizes="(min-width: 48rem) 40rem, 90vw" width="1600" height="1077" loading="lazy" alt="A volunteer works through rotational motion with students at the table.">
+            <div class="venue__text">
+                <p><b>SJPO 2026</b></p>
+                <p class="venue__count">Over 20 students</p>
+                <p>Students from 4 different schools attended our classes at a location provided by Science Centre Singapore.</p>
+            </div>
+        </section>
+
+        <section class="venue venue--online" id="online">
+            <div class="venue__text">
+                <h2 class="ruled">Online</h2>
+                <p><b>SPhO 2025</b></p>
+                <p class="venue__count">Over 40 students</p>
+                <p>Over 20 of them won a bronze, silver or gold medal at the SPhO.</p>
+                <p>Taught live on Zoom from May to October. 14 lessons are recorded, 27 hours in all.</p>
+                <img class="photo" src="assets/img/class-online.webp" srcset="assets/img/class-online-800.webp 800w, assets/img/class-online.webp 1600w" sizes="(min-width: 48rem) 24rem, 90vw" width="1600" height="1081" loading="lazy" alt="Handwritten notes from an online lesson on light as photons, with the photoelectric effect.">
+                <a class="button" href="https://www.youtube.com/@ProjectFizika" target="_blank" rel="noopener">YouTube channel</a>
+            </div>
+            <!-- One line per recording: the YouTube link, its length, and the matching handout. -->
+            <ol class="lessons" aria-label="Recorded SPhO lessons">
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=uC_FTcp6Gws" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Math Preliminaries</a>
+                    <span>2 h 4 min</span>
+                    <a href="spho-resources/Handouts/0.%20SPhO%20Math%20Preliminaries.pdf" target="_blank" rel="noopener" aria-label="Math Preliminaries handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=wYXbDxXakO0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Kinematics</a>
+                    <span>1 h 53 min</span>
+                    <a href="spho-resources/Handouts/1.%20SPhO%20Kinematics.pdf" target="_blank" rel="noopener" aria-label="Kinematics handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=zzecndheI6I" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Dynamics</a>
+                    <span>2 h 12 min</span>
+                    <a href="spho-resources/Handouts/2.%20SPhO%20Dynamics.pdf" target="_blank" rel="noopener" aria-label="Dynamics handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=ohofyr5kuLE" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Oscillations</a>
+                    <span>2 h 10 min</span>
+                    <a href="spho-resources/Handouts/3.%20SPhO%20Oscillations.pdf" target="_blank" rel="noopener" aria-label="Oscillations handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=smpOWQQwvRA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Rotation</a>
+                    <span>2 h 2 min</span>
+                    <a href="spho-resources/Handouts/4.%20SPhO%20Rotation.pdf" target="_blank" rel="noopener" aria-label="Rotation handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=8xAzaR01E9c" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Gravitation</a>
+                    <span>1 h 49 min</span>
+                    <a href="spho-resources/Handouts/5.%20SPhO%20Gravitation.pdf" target="_blank" rel="noopener" aria-label="Gravitation handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=_GzF4MY4nHI" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Electrostatics</a>
+                    <span>1 h 55 min</span>
+                    <a href="spho-resources/Handouts/6.%20SPhO%20Electrostatics.pdf" target="_blank" rel="noopener" aria-label="Electrostatics handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=jVOj7kZQjks" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>DC Circuits</a>
+                    <span>2 h</span>
+                    <a href="spho-resources/Handouts/7.%20SPhO%20DC%20Circuits.pdf" target="_blank" rel="noopener" aria-label="DC Circuits handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=-w3zlMTMP6Q" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Magnetism &amp; Lorentz Force</a>
+                    <span>1 h 57 min</span>
+                    <a href="spho-resources/Handouts/8.%20SPhO%20Magnetism%20&amp;%20Lorentz%20Force.pdf" target="_blank" rel="noopener" aria-label="Magnetism &amp; Lorentz Force handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=itjZ1lZ3B0w" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Electromagnetic Induction</a>
+                    <span>2 h 5 min</span>
+                    <a href="spho-resources/Handouts/9.%20SPhO%20Electromagnetic%20Induction.pdf" target="_blank" rel="noopener" aria-label="Electromagnetic Induction handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=1Yw4NiEM8JY" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>AC &amp; RLC Circuits</a>
+                    <span>1 h 45 min</span>
+                    <a href="spho-resources/Handouts/10.%20SPhO%20AC%20&amp;%20RLC%20Circuits.pdf" target="_blank" rel="noopener" aria-label="AC &amp; RLC Circuits handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=6evYximDyCA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Waves &amp; Optics</a>
+                    <span>1 h 51 min</span>
+                    <a href="spho-resources/Handouts/13.%20SPhO%20Waves%20&amp;%20Optics.pdf" target="_blank" rel="noopener" aria-label="Waves &amp; Optics handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=nUycmM-B6fI" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Special Relativity</a>
+                    <span>2 h 8 min</span>
+                    <a href="spho-resources/Handouts/14.%20SPhO%20Special%20Relativity.pdf" target="_blank" rel="noopener" aria-label="Special Relativity handout">Handout</a>
+                </li>
+                <li>
+                    <a class="lessons__watch" href="https://www.youtube.com/watch?v=B7LDh3jchZw" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Quantum &amp; Nuclear Physics</a>
+                    <span>1 h 52 min</span>
+                    <a href="spho-resources/Handouts/15.%20SPhO%20Quantum%20&amp;%20Nuclear%20Physics.pdf" target="_blank" rel="noopener" aria-label="Quantum &amp; Nuclear Physics handout">Handout</a>
+                </li>
+            </ol>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div>
+            <a class="footer__contact" href="mailto:pho.fizika@gmail.com">Contact us
+                <svg viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><path d="M1 12h36M27 2l10 10-10 10" /></svg>
+            </a>
+            <p class="footer__email">pho.fizika@gmail.com</p>
+        </div>
+        <ul class="footer__links">
+            <li><a href="https://www.instagram.com/project_fizika/">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/company/projectfizika">LinkedIn</a></li>
+            <li><a href="https://discord.gg/wjBv9sYKH9">Discord</a></li>
+            <li><a href="https://blog.projectfizika.com">Blog</a></li>
+        </ul>
+    </footer>
+
+    <script src="assets/nav.js"></script>
+    <script src="assets/reveal.js"></script>
+</body>
+
+</html>
