@@ -38,12 +38,59 @@
     </header>
 
     <main id="main">
-        <section class="opening">
+        <section class="opening opening--cradle">
             <div>
                 <h1>Our Team</h1>
                 <p class="lead">FIZIKA is only possible thanks to the collaborative efforts of our seniors.</p>
             </div>
-            <img src="assets/img/cradle.webp" width="756" height="601" alt="">
+            <!-- cradle.js swings the balls and lets visitors choose how many to drop. -->
+            <div class="cradle" id="cradle">
+                <svg viewBox="82 38 424 338" role="img" aria-label="A Newton’s cradle: balls swing in at one end, and the same number swing out at the other.">
+                    <image href="assets/img/cradle-back.webp" x="82" y="38" width="424" height="338" />
+                    <g class="cradle__ball">
+                        <path class="cradle__far" d="M231 46L139.2 227.0" />
+                        <image href="assets/img/cradle-ball-1.webp" x="-28" y="-28" width="56" height="56" transform="translate(131.1 250.7)" />
+                        <path d="M182.5 60L139.2 227.0" />
+                    </g>
+                    <g class="cradle__ball">
+                        <path class="cradle__far" d="M281 46L249.5 237.0" />
+                        <image href="assets/img/cradle-ball-2.webp" x="-28" y="-28" width="56" height="56" transform="translate(249.5 262.0)" />
+                        <path d="M232 60L249.5 237.0" />
+                    </g>
+                    <g class="cradle__ball">
+                        <path class="cradle__far" d="M331 46L299.5 237.0" />
+                        <image href="assets/img/cradle-ball-3.webp" x="-28" y="-28" width="56" height="56" transform="translate(299.5 262.0)" />
+                        <path d="M283 60L299.5 237.0" />
+                    </g>
+                    <g class="cradle__ball">
+                        <path class="cradle__far" d="M382 46L349.5 237.0" />
+                        <image href="assets/img/cradle-ball-4.webp" x="-28" y="-28" width="56" height="56" transform="translate(349.5 262.0)" />
+                        <path d="M333 60L349.5 237.0" />
+                    </g>
+                    <g class="cradle__ball">
+                        <path class="cradle__far" d="M432 46L399.5 237.0" />
+                        <image href="assets/img/cradle-ball-5.webp" x="-28" y="-28" width="56" height="56" transform="translate(399.5 262.0)" />
+                        <path d="M384 60L399.5 237.0" />
+                    </g>
+                    <image href="assets/img/cradle-front.webp" x="82" y="38" width="424" height="338" />
+                </svg>
+                <div class="cradle__count" role="group" aria-label="How many balls to drop" hidden>
+                    <button type="button" data-balls="1" aria-pressed="true" aria-label="1 ball">1</button>
+                    <button type="button" data-balls="2" aria-pressed="false" aria-label="2 balls">2</button>
+                    <button type="button" data-balls="3" aria-pressed="false" aria-label="3 balls">3</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="invite" id="volunteer">
+            <div>
+                <h2>Volunteer with us</h2>
+                <p>Are you a student who enjoys physics? Help us teach classes, run workshops or write handouts.</p>
+            </div>
+            <div class="invite__contact">
+                <a class="button" href="mailto:pho.fizika@gmail.com?subject=Volunteering%20with%20FIZIKA&amp;body=I%20would%20like%20to%20help%20with%20(classes%2C%20workshops%20or%20handouts)%3A%20">Email us</a>
+                <p>pho.fizika@gmail.com</p>
+            </div>
         </section>
 
         <section class="founders" aria-labelledby="founders">
@@ -103,6 +150,7 @@
 
     <script src="assets/nav.js"></script>
     <script src="assets/reveal.js"></script>
+    <script src="assets/cradle.js"></script>
 </body>
 
 </html>

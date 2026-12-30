@@ -72,7 +72,8 @@
     const rowFor = (r, terms) => {
         const href = r.url || encodeURI(r.file).replace(/#/g, '%23');
         const tag = TAGS[r.type] || r.type;
-        const name = `${r.competition} ${r.topic} ${tag}`;
+        // Past exams are already named in full, like "2025 Solutions".
+        const name = [r.competition, r.topic, r.type !== 'Past Exams' && tag].filter(Boolean).join(' ');
         const covers = coversLine(r, terms);
         const unsolved = r.type === 'Handout'
             && !resources.some((o) => o.type === 'Solution' && o.competition === r.competition && o.topic === r.topic);

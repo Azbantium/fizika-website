@@ -432,7 +432,17 @@ div.photo {
 .opening .lead { margin-top: 1.5rem; }
 .opening img { justify-self: center; max-height: 19rem; width: auto; }
 
+/* Our Team: the Newton's cradle, with buttons beside it for how many balls to drop. */
+.cradle { display: flex; align-items: center; justify-content: flex-end; gap: 1.25rem; }
+.cradle > svg { flex: 0 1 23.8rem; min-width: 0; overflow: visible; }
+.cradle path { fill: none; stroke: #4a2f2a; stroke-width: 1.8; stroke-linecap: round; }
+.cradle .cradle__far { stroke: #6d5a55; stroke-width: 1.5; }
+.cradle__count { display: grid; gap: 0.6rem; }
+@media (min-width: 64rem) { .opening--cradle { grid-template-columns: minmax(0, 1fr) minmax(0, 28.3rem); } }
+
 @media (max-width: 47.99rem) {
+    .cradle { justify-content: flex-start; }
+    .cradle > svg { flex-basis: 14.5rem; }
     .opening { grid-template-columns: minmax(0, 1fr); row-gap: 2rem; }
     .opening img { max-height: 11.5rem; justify-self: start; }
 }
@@ -511,6 +521,8 @@ div.photo {
 .cycle__steps { display: grid; gap: 1rem; margin: 0; padding: 0; list-style: none; }
 .cycle h3 { font-size: 1.125rem; font-weight: 600; line-height: 1.3; }
 .cycle p { margin-top: 0.2rem; }
+.cycle .whole { white-space: nowrap; }
+.cycle__step:nth-child(4) > img { max-width: calc(var(--part) * 0.82); }
 .cycle__step > img, .cycle__bulb {
     position: absolute;
     left: calc(50% + var(--x) * var(--r));
@@ -525,11 +537,13 @@ div.photo {
 @media (min-width: 48rem) {
     .cycle { --r: 9.4rem; --cy: 12.75rem; --part: 5.5rem; --reach: 3.5rem; height: 30rem; padding-top: 0; }
     .cycle h3 { font-size: 1.0625rem; }
-    .cycle p { font-size: 0.9375rem; }
+    .cycle p { font-size: 0.9375rem; text-wrap: balance; }
     .cycle__step > div { position: absolute; top: calc(var(--cy) + var(--y) * var(--r)); translate: 0 -50%; }
     .cycle__step--right > div { left: calc(50% + var(--x) * var(--r) + var(--reach)); max-width: min(13rem, 50% - var(--x) * var(--r) - var(--reach)); }
     .cycle__step--left > div { right: calc(50% - var(--x) * var(--r) + var(--reach)); max-width: min(13rem, 50% + var(--x) * var(--r) - var(--reach)); text-align: right; }
     .cycle__step:nth-child(2) { --reach: 3.2rem; }
+    .cycle__step:nth-child(2) > img { translate: calc(-50% - 0.55rem) -50%; }
+    .cycle__step:nth-child(4) { --reach: 3.2rem; }
     .cycle__step--return { --reach: 4.75rem; }
     .cycle__step--below > div { left: 50%; top: calc(var(--cy) + var(--r) + 3.1rem); width: 20rem; translate: -50% 0; text-align: center; }
 }
@@ -572,10 +586,11 @@ div.photo {
 .motor__back path + path { stroke: #b9713f; }
 .motor__side p { max-width: 34ch; text-wrap: pretty; }
 .motor__shapes { display: flex; gap: 0.6rem; margin-top: 1.1rem; }
-.motor__shapes[hidden] { display: none; }
-.motor__shapes button { width: 3.25rem; height: 3.25rem; padding: 0.6rem; border: 1px solid #a08a66; border-radius: 50%; background: #fffaf1; color: var(--ink); cursor: pointer; }
-.motor__shapes button:hover { border-color: var(--blue); }
-.motor__shapes button[aria-pressed="true"] { background: var(--sky); border-color: var(--blue); }
+.motor__shapes[hidden], .cradle__count[hidden] { display: none; }
+.motor__shapes button, .cradle__count button { width: 3.25rem; height: 3.25rem; padding: 0.6rem; border: 1px solid #a08a66; border-radius: 50%; background: #fffaf1; color: var(--ink); cursor: pointer; }
+.motor__shapes button:hover, .cradle__count button:hover { border-color: var(--blue); }
+.motor__shapes button[aria-pressed="true"], .cradle__count button[aria-pressed="true"] { background: var(--sky); border-color: var(--blue); }
+.cradle__count button { font: inherit; font-size: 1.25rem; line-height: 1; }
 .motor__shapes svg { display: block; }
 .motor__shapes path { stroke: currentColor; stroke-width: 3; stroke-linecap: round; }
 @media (min-width: 48rem) {
@@ -693,6 +708,7 @@ div.photo {
 .tag { display: inline-block; padding: 0.15rem 0.65rem; border-radius: 0.3rem; background: var(--tag, var(--cream)); font-size: 0.875rem; line-height: 1.4; }
 .tag--handout { --tag: var(--pale); }
 .tag--solution { --tag: #ffcf9e; }
+.tag--past-exams { --tag: #d9e8b4; }
 
 .file-button {
     display: flex;

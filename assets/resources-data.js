@@ -29,6 +29,7 @@ window.FIZIKA_RESOURCES = [
     { competition: 'SJPO', type: 'Handout', topic: 'E/M IV', file: 'sjpo-resources/Core/Handouts/8. SJPO EM IV.pdf', pages: 21, mb: 3.4 },
     { competition: 'SJPO', type: 'Solution', topic: 'E/M IV', file: 'sjpo-resources/Core/Solutions/8. SJPO EM IV.pdf', pages: 23, mb: 3.4 },
     { competition: 'SJPO', type: 'Handout', topic: 'Thermodynamics', file: 'sjpo-resources/Core/Handouts/9. SJPO Thermo.pdf', pages: 19, mb: 1.2 },
+    { competition: 'SJPO', type: 'Past Exams', topic: '2026 Solutions', file: 'sjpo-resources/Past Exams/SJPO 2026 Solutions (Unofficial).pdf', pages: 14, mb: 0.3, about: 'Unofficial solutions to the 2026 General Round paper, made by FIZIKA.' },
     { competition: 'SJPO', type: 'Past Exams', topic: 'Past papers', url: 'https://phoxiv.org/olympiads/sjpo', note: 'On phoXiv', about: 'Past papers, hosted by phoXiv.' },
 
     { competition: 'SPhO', type: 'Handout', topic: 'Math Preliminaries', file: 'spho-resources/Handouts/0. SPhO Math Preliminaries.pdf', pages: 14, mb: 0.5 },
@@ -60,6 +61,8 @@ window.FIZIKA_RESOURCES = [
     { competition: 'SPhO', type: 'Handout', topic: 'Special Relativity', file: 'spho-resources/Handouts/14. SPhO Special Relativity.pdf', pages: 24, mb: 0.8 },
     { competition: 'SPhO', type: 'Solution', topic: 'Special Relativity', file: 'spho-resources/Solutions/14. SPhO Special Relativity (Solutions).pdf', pages: 34, mb: 1.0 },
     { competition: 'SPhO', type: 'Handout', topic: 'Quantum & Nuclear Physics', file: 'spho-resources/Handouts/15. SPhO Quantum & Nuclear Physics.pdf', pages: 17, mb: 2.3 },
+    { competition: 'SPhO', type: 'Past Exams', topic: '2025 Questions', file: 'spho-resources/Past Exams/SPhO 2025 Questions (Unofficial).pdf', pages: 7, mb: 2.4, about: 'Unofficial 2025 paper, made by FIZIKA with students who sat it.' },
+    { competition: 'SPhO', type: 'Past Exams', topic: '2025 Solutions', file: 'spho-resources/Past Exams/SPhO 2025 Solutions (Unofficial).pdf', pages: 19, mb: 4.0, about: 'Unofficial solutions to the 2025 paper, made by FIZIKA. Includes the questions.' },
     { competition: 'SPhO', type: 'Past Exams', topic: 'Past papers', url: 'https://phoxiv.org/olympiads/spho', note: 'On phoXiv', about: 'Past papers, hosted by phoXiv.' },
 ];
 
